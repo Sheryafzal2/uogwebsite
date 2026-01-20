@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.headbar {
+    height: 100px;
+    background-color: steelblue;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 40px;
+}
+
+#logo {
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 1100px;
+}
+
+/* Buttons in row */
+.btns {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+}
+.bt{
+    border-radius: 40%;
+    flex-wrap: wrap;
+    cursor: pointer;
+    color: steelblue;
+    object-fit: cover;
+}
+.headbar{
+    height: 150px;
+    background-color: steelblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#hero{
+    height: 600px;
+    width: 1000px;
+    margin-top: 10px;
+    object-fit: cover;
+}
+.herosection{
+     background-color: #013A63;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+#hero:hover{
+    content: url(2nd.jpeg);
+     transition: 10s ease;
+     transition-duration: 5s;
+}
+.history{
+    height: 200px;
+}
+#history{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+#para1{
+    margin-left: 70px;
+    margin-top: 15px;
+    height: 90px;
+    font-weight: 800;
+    justify-content: center;
+}
+.pvp{
+    height: 500px;
+      width: 23%;
+      margin-top: 15px;
+      margin-left: 0px;
+      color: white;
+      flex-direction: row;
+      justify-content: center;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin-left: 600px;
+}
+.prin{
+    margin-left: 50px;
+    margin-top: 10px;
+}
+#stf{
+    margin-top: 300px;
+}
+.staf{
+    margin-left: 50px;
+    color: white;
+    margin-top: 100px;
+}
+.ptp{
+     height: 500px;
+      width: 23%;
+      margin-top: 30px;
+      margin-left: 0px;
+      color: white;
+      flex-direction: row;
+      justify-content: center;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin-left: 600px;
+}
+.staff{
+    background-color: #013A63;
+    height: 900px;
+}
+.no{
+    color: white;
+    background-color: #013A63;
+    justify-content: center;
+    text-align: center;
+    height: 90px;
+    font-weight: 600;
+    display: flex;
+}
+.pv{
+    margin-left: 25px;
+    justify-content: center;
+    align-items: center;
+}
+.d{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.cit{
+    margin-left: 95px;
+    margin-top: 75px;
+}
+.desc{
+    margin-left: 20px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    color: white;
+}
+#pic{
+    margin-bottom: 40px;
+}
+#fs{
+    height: 290px;
+}
+.citfaculty{
+    background-color: #013A63;
+    height: 650px;
+}
+.citfacul{
+    margin-right: 50px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#hod{
+    height: 350px;
+}
+.hdd{
+    margin-left: 35px;
+    margin-top: 50px;
+}
+.nam{
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.bt{
+    color: white;
+    background-color: #013A63;
+}
+.contact{
+    background-color: black;
+    color: white;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+}
+.facebook{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-right: 1300px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+@media screen and (max-width: 992px) {
+    #logo {
+        height: 70px;
+        width: 70px;
+        margin-right: 0;
+    }
+
+    .btns {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    #hero {
+        width: 90%;
+        height: auto;
+    }
+
+    .pvp, .ptp {
+        margin-left: 0;
+    }
+
+    #para1 {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .headbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .btns {
+        width: 100%;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    #para1, .desc {
+        margin-left: 10px;
+        margin-right: 10px;
+        font-size: 14px;
+    }
+
+    #hero {
+        max-width: 100%;
+    }
+
+    .pvp, .ptp {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #stf, #fs, #hod, #pic {
+        margin-top: 20px;
+        max-width: 80%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #logo {
+        height: 60px;
+        width: 60px;
+    }
+
+    .bt {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    #history {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #para1, .desc {
+        font-size: 12px;
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+    #hero {
+        width: 100%;
+        height: auto;
+    }
+
+    .pvp, .ptp, .daeoffer section {
+        margin-left: 0;
+        margin-right: 0;
+        width: 90%;
+    }
+
+    .citfaculty img, .daeoffer img, .hod img {
+        width: 100%;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    .staff, .citfaculty, .hod, .history {
+        padding: 20px 10px;
+    }
+}
